@@ -1,0 +1,13 @@
+# NLP/ML Libraries
+transformers
+torch
+scikit-learn
+datasets
+accelerate
+protobuf
+
+# Data Handling
+pandas
+
+# Database
+mysql-connector-python

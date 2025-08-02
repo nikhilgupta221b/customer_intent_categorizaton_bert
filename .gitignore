@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+.ipynb_checkpoints/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Machine Learning Outputs
+# Trained models and related files
+models/fine-tuned-intent-classifier/
+
+# Training checkpoints and logs
+training/trainer_output/
+
+# IDE and OS specific files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Logs and temporary files
+*.log
+*.bak
+*.swp
